@@ -1,0 +1,6 @@
+[
+    {
+        "path": "/hashira/[key]/",
+        "matchPath": "/hashira/:key"
+    }
+]
