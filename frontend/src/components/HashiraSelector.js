@@ -160,7 +160,9 @@ const HashiraSelector = ({ hashira = [], onSelect, selected }) => {
                       width: PORTRAIT,
                       height: PORTRAIT,
                       borderRadius: '50%',
-                      background: `radial-gradient(circle at 35% 35%, ${h.accent}, ${h.color})`,
+                      background: h.image
+                        ? `url(${h.image}) center/cover no-repeat`
+                        : `radial-gradient(circle at 35% 35%, ${h.accent}, ${h.color})`,
                       border: isSelected
                         ? '3px solid var(--gold)'
                         : `2px solid ${h.color}88`,
@@ -171,22 +173,25 @@ const HashiraSelector = ({ hashira = [], onSelect, selected }) => {
                       alignItems: 'center',
                       justifyContent: 'center',
                       transition: 'box-shadow 0.3s ease, border 0.2s ease',
+                      overflow: 'hidden',
                     }}
                   >
-                    <span
-                      style={{
-                        color: 'rgba(255,255,255,0.92)',
-                        fontFamily: 'var(--font-display)',
-                        fontSize: '0.72rem',
-                        fontWeight: 700,
-                        letterSpacing: '0.05em',
-                        textShadow: '0 1px 4px rgba(0,0,0,0.55)',
-                        userSelect: 'none',
-                        pointerEvents: 'none',
-                      }}
-                    >
-                      {h.element}
-                    </span>
+                    {!h.image && (
+                      <span
+                        style={{
+                          color: 'rgba(255,255,255,0.92)',
+                          fontFamily: 'var(--font-display)',
+                          fontSize: '0.72rem',
+                          fontWeight: 700,
+                          letterSpacing: '0.05em',
+                          textShadow: '0 1px 4px rgba(0,0,0,0.55)',
+                          userSelect: 'none',
+                          pointerEvents: 'none',
+                        }}
+                      >
+                        {h.element}
+                      </span>
+                    )}
                   </div>
 
                   {/* Name */}

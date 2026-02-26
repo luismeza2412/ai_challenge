@@ -14,7 +14,7 @@ export const HASHIRA = [
     accent: '#5bc8f5',
     description: 'La calma antes del corte.',
     poeticNarrative: 'El agua no busca la victoria; la rodea. Quien camina este sendero aprende que la fuerza más profunda no reside en el golpe, sino en la corriente que lo precede. Cada forma es un río que comienza en la quietud y termina en el filo.',
-    image: null,
+    image: '/static/images/tomioka.png',
   },
   {
     _key: 'flame_hashira',
@@ -26,7 +26,7 @@ export const HASHIRA = [
     accent: '#f39c12',
     description: 'El corazón arde más que la llama.',
     poeticNarrative: 'La llama no pide permiso para brillar, ni se disculpa por consumir lo que toca. Este camino forja al guerrero desde adentro: primero arde el miedo, luego la duda, y lo que queda es la llama que nunca se apaga aunque el cuerpo caiga.',
-    image: null,
+    image: '/static/images/Rengoku_Kyojuro.png',
   },
   {
     _key: 'sound_hashira',
@@ -38,7 +38,7 @@ export const HASHIRA = [
     accent: '#e056ef',
     description: 'El sonido del trueno anuncia al guerrero.',
     poeticNarrative: 'El sonido llega antes que la vista, y muere después que el recuerdo. Quien domina esta respiración convierte cada movimiento en música: una sinfonía breve y devastadora donde el primer compás ya es el último para el enemigo.',
-    image: null,
+    image: '/static/images/tengen_uzui.png',
   },
   {
     _key: 'love_hashira',
@@ -50,7 +50,7 @@ export const HASHIRA = [
     accent: '#f1a1a8',
     description: 'El amor que corta más que el odio.',
     poeticNarrative: 'El amor no es suave cuando protege lo que aprecia. Esta senda enseña que la ternura y la devastación nacen del mismo lugar del corazón, y que el guerrero más peligroso es aquel que lucha por algo que no puede perder.',
-    image: null,
+    image: '/static/images/Mitsuri_Kanroji.png',
   },
   {
     _key: 'insect_hashira',
@@ -62,7 +62,7 @@ export const HASHIRA = [
     accent: '#a8e6b0',
     description: 'El veneno más dulce es el que no se siente.',
     poeticNarrative: 'La mariposa no tiene la fuerza para cortar, pero tiene algo más: la paciencia del veneno. Este camino pertenece a quienes comprenden que la elegancia y la lethaldad no se contradicen; florecen juntas, como una flor sobre un hueso.',
-    image: null,
+    image: '/static/images/Shinobu_Kocho.png',
   },
   {
     _key: 'mist_hashira',
@@ -74,7 +74,7 @@ export const HASHIRA = [
     accent: '#bdc3c7',
     description: 'La niebla borra el pasado.',
     poeticNarrative: 'La niebla no existe ni aquí ni allá; habita el espacio entre los dos. Quien sigue esta respiración aprende a moverse donde el ojo no puede seguir, a ser la duda en la mente del adversario antes de ser el filo en su guardia.',
-    image: null,
+    image: '/static/images/Muichiro_Tokito.png',
   },
   {
     _key: 'stone_hashira',
@@ -86,7 +86,7 @@ export const HASHIRA = [
     accent: '#a1887f',
     description: 'La roca inmóvil es la base del mundo.',
     poeticNarrative: 'La piedra no ataca; resiste. Y en esa resistencia acumula una fuerza que ninguna llama puede derretir. El sendero de la Roca exige que el guerrero entierre su ego más profundo que sus raíces, para que cuando golpee, lo haga con el peso de la tierra misma.',
-    image: null,
+    image: '/static/images/Gyomei_Himejima.png',
   },
   {
     _key: 'wind_hashira',
@@ -98,7 +98,7 @@ export const HASHIRA = [
     accent: '#76d7c4',
     description: 'El viento no perdona ni la sombra.',
     poeticNarrative: 'El viento no avisa. No negocia. No recuerda. Esta respiración convierte al guerrero en algo sin forma y sin tregua: una ráfaga que cruza la oscuridad dejando solo el silencio donde antes había amenaza.',
-    image: null,
+    image: '/static/images/Sanemi_Shinazugawa.png',
   },
   {
     _key: 'serpent_hashira',
@@ -110,7 +110,7 @@ export const HASHIRA = [
     accent: '#7f8fa6',
     description: 'La serpiente golpea sin que el ojo la vea.',
     poeticNarrative: 'La serpiente no corre en línea recta; avanza en curvas que el enemigo no sabe leer. Este camino es el de la geometría oculta: cada ondulación del filo traza un destino que el adversario comprende demasiado tarde.',
-    image: null,
+    image: '/static/images/Obanai_Iguro.png',
   },
 ];
 

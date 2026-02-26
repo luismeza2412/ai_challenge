@@ -6468,24 +6468,24 @@ module.exports = require("punycode");
 /***/ }),
 
 /***/ "react":
-/*!*************************************************************************************************************!*\
-  !*** external "/Users/admin/Documents/consulting/cursor/ai_challenge/frontend/node_modules/react/index.js" ***!
-  \*************************************************************************************************************/
+/*!******************************************************************************************!*\
+  !*** external "D:\\AI_CHALLENGE\\ai_challenge\\frontend\\node_modules\\react\\index.js" ***!
+  \******************************************************************************************/
 /***/ ((module) => {
 
 "use strict";
-module.exports = require("/Users/admin/Documents/consulting/cursor/ai_challenge/frontend/node_modules/react/index.js");
+module.exports = require("D:\\AI_CHALLENGE\\ai_challenge\\frontend\\node_modules\\react\\index.js");
 
 /***/ }),
 
 /***/ "react-dom/server":
-/*!******************************************************************************************************************!*\
-  !*** external "/Users/admin/Documents/consulting/cursor/ai_challenge/frontend/node_modules/react-dom/server.js" ***!
-  \******************************************************************************************************************/
+/*!***********************************************************************************************!*\
+  !*** external "D:\\AI_CHALLENGE\\ai_challenge\\frontend\\node_modules\\react-dom\\server.js" ***!
+  \***********************************************************************************************/
 /***/ ((module) => {
 
 "use strict";
-module.exports = require("/Users/admin/Documents/consulting/cursor/ai_challenge/frontend/node_modules/react-dom/server.js");
+module.exports = require("D:\\AI_CHALLENGE\\ai_challenge\\frontend\\node_modules\\react-dom\\server.js");
 
 /***/ }),
 

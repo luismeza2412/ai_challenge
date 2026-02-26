@@ -56,7 +56,9 @@ const HashiraDetailPage = ({ params }) => {
               height: '80px',
               borderRadius: '50%',
               flexShrink: 0,
-              background: `radial-gradient(circle at 35% 35%, ${hashira.accent}, ${hashira.color})`,
+              background: hashira.image
+                ? `url(${hashira.image}) center/cover no-repeat`
+                : `radial-gradient(circle at 35% 35%, ${hashira.accent}, ${hashira.color})`,
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',
@@ -64,9 +66,10 @@ const HashiraDetailPage = ({ params }) => {
               fontFamily: 'var(--font-display)',
               color: '#fff',
               fontWeight: 700,
+              overflow: 'hidden',
             }}
           >
-            {hashira.element}
+            {!hashira.image && hashira.element}
           </div>
 
           <div style={{ flex: 1 }}>

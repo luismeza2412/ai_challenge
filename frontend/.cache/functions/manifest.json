@@ -2,10 +2,10 @@
     {
         "functionRoute": "hunterRouteApi",
         "pluginName": "default-site-plugin",
-        "originalAbsoluteFilePath": "/Users/admin/Documents/consulting/cursor/ai_challenge/frontend/src/api/hunterRouteApi.js",
+        "originalAbsoluteFilePath": "D:/AI_CHALLENGE/ai_challenge/frontend/src/api/hunterRouteApi.js",
         "originalRelativeFilePath": "hunterRouteApi.js",
         "relativeCompiledFilePath": "hunterRouteApi.js",
-        "absoluteCompiledFilePath": "/Users/admin/Documents/consulting/cursor/ai_challenge/frontend/.cache/functions/hunterRouteApi.js",
+        "absoluteCompiledFilePath": "D:\\AI_CHALLENGE\\ai_challenge\\frontend\\.cache\\functions\\hunterRouteApi.js",
         "functionId": "hunter-route-api-js"
     }
 ]

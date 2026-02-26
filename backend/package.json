@@ -12,10 +12,11 @@
     "sails-hook-sockets": "^3.0.0"
   },
   "devDependencies": {
+    "cross-env": "^10.1.0",
     "eslint": "5.16.0"
   },
   "scripts": {
-    "start": "ARANGO_PASS=arango NODE_ENV=production node app.js",
+    "start": "cross-env ARANGO_PASS=arango NODE_ENV=production node app.js",
     "test": "npm run lint && npm run custom-tests && echo 'Done.'",
     "lint": "./node_modules/eslint/bin/eslint.js . --max-warnings=0 --report-unused-disable-directives && echo '✔  Your .js files look good.'",
     "custom-tests": "echo \"(No other custom tests yet.)\" && echo"

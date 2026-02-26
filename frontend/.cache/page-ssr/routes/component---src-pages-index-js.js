@@ -6969,7 +6969,7 @@ __webpack_require__.r(__webpack_exports__);
  * HTTP client for the Sails backend running on localhost:1338.
  */
 
-const BASE_URL = ({}).GATSBY_API_URL || 'http://localhost:1338';
+const BASE_URL = ({}).GATSBY_API_URL || 'http://localhost:1337';
 
 /**
  * POST /hunter-route

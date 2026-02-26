@@ -77,8 +77,11 @@ const RoutePage = ({ location }) => {
               width: 56,
               height: 56,
               borderRadius: '50%',
-              background: `radial-gradient(circle at 35% 35%, ${hashira.accent}, ${hashira.color})`,
+              background: hashira.image
+                ? `url(${hashira.image}) center/cover no-repeat`
+                : `radial-gradient(circle at 35% 35%, ${hashira.accent}, ${hashira.color})`,
               margin: '0 auto 1.5rem',
+              overflow: 'hidden',
             }}
           />
           <p
@@ -115,7 +118,9 @@ const RoutePage = ({ location }) => {
               height: '64px',
               borderRadius: '50%',
               flexShrink: 0,
-              background: `radial-gradient(circle at 35% 35%, ${hashira.accent}, ${hashira.color})`,
+              background: hashira.image
+                ? `url(${hashira.image}) center/cover no-repeat`
+                : `radial-gradient(circle at 35% 35%, ${hashira.accent}, ${hashira.color})`,
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',
@@ -123,9 +128,10 @@ const RoutePage = ({ location }) => {
               fontFamily: 'var(--font-display)',
               fontSize: '0.7rem',
               fontWeight: 700,
+              overflow: 'hidden',
             }}
           >
-            {hashira.element}
+            {!hashira.image && hashira.element}
           </div>
 
           <div style={{ flex: 1 }}>
